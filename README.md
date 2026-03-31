@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Maryam
 
-<!--
-**maryamalibuilds/maryamalibuilds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer science student based in Dubai, focused on data and web development.
 
-Here are some ideas to get you started:
+## Skills
+- Python (data analysis, scripting, object-oriented programming)
+- SQL (relational databases, joins, aggregation)
+- JavaScript, HTML and CSS
+- Figma (UI/UX design)
+- R (data analysis)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- E-commerce data analysis and prediction using Python
+- Interactive web dashboard using JavaScript
+- SQL database management system
+
+## Connect
+LinkedIn: https://www.linkedin.com/in/maryamalibuilds  
+Email: maryamali.builds@gmail.com
