@@ -1,6 +1,10 @@
 # Hi, I'm Maryam
+Hi, I'm Maryam 👋  
 
-Computer science student based in Dubai, focused on data and web development.
+Computer Science student specializing in data analytics and software development.  
+I build data-driven projects using Python, SQL, and JavaScript, with a focus on solving real-world problems and creating efficient solutions.  
+
+Currently exploring data analysis, web development, and scalable applications.
 
 ## Skills
 - Python (data analysis, scripting, object-oriented programming)
