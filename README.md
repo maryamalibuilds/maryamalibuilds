@@ -13,7 +13,7 @@ I am interested in applying data analytics, databases and AI to business decisio
 | **[YouTube Intelligence Engine](https://github.com/maryamalibuilds/youtube-intelligence-engine)** | Turning large volumes of audience feedback into actionable insights | NLP, semantic search, retrieval-augmented Q&A and experiment tracking; fitness-coaching case study using 10,764 comments from 63 videos. [Project documentation](https://github.com/maryamalibuilds/youtube-intelligence-engine/blob/main/docs/REPORT.md) |
 | **[Job Application Tracker Database](https://github.com/maryamalibuilds/Job-Application-Tracker-Database)** | Structuring application activity for reporting | MySQL relational schema, constraints, multi-table joins and analytical reporting views; illustrative sample data. |
 
-The featured projects are portfolio prototypes and use AI-assisted development. Warehouse outcomes are simulated; audience retrieval scores are preliminary experimental results, not commercial performance claims.
+
 
 ## Technical foundations
 
