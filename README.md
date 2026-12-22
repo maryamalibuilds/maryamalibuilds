@@ -26,7 +26,7 @@ Audience intelligence prototype for identifying recurring consumer pain points, 
 
 [Project documentation](https://github.com/maryamalibuilds/youtube-intelligence-engine/blob/main/docs/REPORT.md)
 
-Both projects are AI-assisted portfolio prototypes. Warehouse results are simulated; retrieval scores are preliminary experimental results.
+
 
 ## Technical foundations
 
